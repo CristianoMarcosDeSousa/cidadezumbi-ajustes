@@ -1,0 +1,4 @@
+v 1
+# Cidade Zumbi: ajustes que o jogo baixa ao abrir. Nao tem codigo aqui, so numeros, avisos e presentes.
+# Linha que comeca com # e ignorada.
+aviso teste1 Ajustes pela internet: funcionando!
