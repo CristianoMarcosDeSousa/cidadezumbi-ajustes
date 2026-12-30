@@ -3,12 +3,3 @@ v 1
 # Linha que comeca com # e ignorada.
 # Ranking semanal (a chave do Firebase e publica mesmo, quem protege sao as regras do banco)
 ranking https://cidade-zumbi-default-rtdb.firebaseio.com AIzaSyCGOOF0SA-Q8LfamdHoBSDyd8Gv9wHn88M
-# TESTE: apagar as linhas teste antes do lancamento, senao todo jogador novo ganha
-presente teste3 1000 10000 +1000 gemas e +10000 de ouro!
-presente teste4 1000 10000 +1000 gemas e +10000 de ouro!
-presente teste5 1000 10000 +1000 gemas e +10000 de ouro!
-presente teste6 1000 10000 +1000 gemas e +10000 de ouro!
-presente teste7 1000 10000 +1000 gemas e +10000 de ouro!
-carta teste_correio1 premio 2026-12-29 30 0 Gemas para teste|Gemas para teste
-carta_en teste_correio1 Test gems|Test gems
-carta_es teste_correio1 Gemas de prueba|Gemas de prueba
