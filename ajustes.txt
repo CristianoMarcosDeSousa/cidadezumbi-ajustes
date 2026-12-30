@@ -3,3 +3,6 @@ v 1
 # Linha que comeca com # e ignorada.
 # Ranking semanal (a chave do Firebase e publica mesmo, quem protege sao as regras do banco)
 ranking https://cidade-zumbi-default-rtdb.firebaseio.com AIzaSyCGOOF0SA-Q8LfamdHoBSDyd8Gv9wHn88M
+# Carta para um jogador so (o codigo e um resumo que so o celular dele reconhece). O kit so existe no APK de teste
+carta_so 73a8728957e60de5 kit_mugen premio 2026-12-30 0 0 Kit mítico do Mugen|Kit mítico no nível 50, conta no nível máximo e ouro para liberar todos os talentos. Bom teste!
+kit kit_mugen
