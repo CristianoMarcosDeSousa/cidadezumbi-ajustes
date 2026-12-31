@@ -3,5 +3,17 @@ v 1
 # Linha que comeca com # e ignorada.
 # Ranking semanal (a chave do Firebase e publica mesmo, quem protege sao as regras do banco)
 ranking https://cidade-zumbi-default-rtdb.firebaseio.com AIzaSyCGOOF0SA-Q8LfamdHoBSDyd8Gv9wHn88M
-# Celular do dono: no APK de teste as compras nao cobram nada e entregam tudo
-testador 73a8728957e60de5
+# Balanceamento 2026-12-31: menos dano do heroi, comeco mais dificil
+num DANO_HABILIDADES 0.62
+num CRIT_DANO 1.7
+num PASSO_DANO 9
+fase 1 0.55 0.74
+fase 2 1.05 1.1
+fase 3 1.6 1.5
+fase 4 2.1 1.75
+fase 5 3.5 2.25
+fase 6 5.2 2.7
+fase 7 7.2 3.2
+fase 8 10 3.9
+fase 9 16 5
+lista ChefeFase 1,0.22,0.45,0.6,0.32,0.34,0.36,0.38,0.44,0.48
