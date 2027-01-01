@@ -17,3 +17,13 @@ fase 7 7.2 3.2
 fase 8 10 3.9
 fase 9 16 5
 lista ChefeFase 1,0.25,0.45,0.6,0.32,0.34,0.36,0.38,0.44,0.48
+# gemas dos chefes no minimo (o APK novo nao da mais gemas em partida)
+ganho 1 150 1000 1 2 2 4
+ganho 2 300 2000 2 2 3 7
+ganho 3 430 3000 2 3 4 8
+ganho 4 560 4000 3 4 5 10
+ganho 5 690 5000 3 5 6 11
+ganho 6 820 6000 4 5 7 13
+ganho 7 950 7000 4 6 8 14
+ganho 8 1080 8000 5 7 9 16
+ganho 9 1210 9000 5 8 10 17
