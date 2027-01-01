@@ -27,3 +27,12 @@ ganho 6 820 6000 4 5 7 13
 ganho 7 950 7000 4 6 8 14
 ganho 8 1080 8000 5 7 9 16
 ganho 9 1210 9000 5 8 10 17
+# metade das gemas gratis nas missoes e no login
+premio diaria 2 gemas:15
+premio diaria 4 gemas:25
+premio semanal 1 gemas:25
+premio semanal 3 gemas:35
+premio login 2 gemas:30
+premio login 4 gemas:30
+premio login 6 gemas:30
+premio login 7 gemas:60,ouro:10000,bau:epico:1
