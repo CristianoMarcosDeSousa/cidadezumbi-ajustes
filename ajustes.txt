@@ -3,6 +3,9 @@ v 1
 # Linha que comeca com # e ignorada.
 # Ranking semanal (a chave do Firebase e publica mesmo, quem protege sao as regras do banco)
 ranking https://cidade-zumbi-default-rtdb.firebaseio.com AIzaSyCGOOF0SA-Q8LfamdHoBSDyd8Gv9wHn88M
+# Arena ao vivo e convite de amigo (as regras do banco ja foram publicadas)
+convite ligado
+duelo ligado
 # Balanceamento 2027-01-01: menos dano do heroi, comeco mais dificil e fases 4 a 9 com subida mais suave
 num DANO_HABILIDADES 0.62
 num CRIT_DANO 1.7
