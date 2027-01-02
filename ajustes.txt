@@ -1,5 +1,5 @@
 v 1
-# Cidade Zumbi: ajustes que o jogo baixa ao abrir. Nao tem codigo aqui, so numeros, avisos e presentes.
+# Horde Horizon: ajustes que o jogo baixa ao abrir. Nao tem codigo aqui, so numeros, avisos e presentes.
 # Linha que comeca com # e ignorada.
 # Ranking semanal (a chave do Firebase e publica mesmo, quem protege sao as regras do banco)
 ranking https://cidade-zumbi-default-rtdb.firebaseio.com AIzaSyCGOOF0SA-Q8LfamdHoBSDyd8Gv9wHn88M
